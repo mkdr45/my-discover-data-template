@@ -5,8 +5,8 @@
 
 ## 使い方
 
-1. このページの右上の **Use this template** → **Create a new repository** を押す
-2. Repository name に `my-discover-data` と入れ、公開範囲を **Private** にして作成する
+1. このページのファイル一覧の上にある **Use this template** を押す（メニューが出たら **Create a new repository** を選ぶ）
+2. Repository name に `my-discover-data` と入れ、公開範囲を **Private** にして、**Create repository from template** を押す
 3. 作ったリポジトリの `sources.json` を開き、`topics`（話題と、検索に使う言葉）を自分好みに書き換える
 4. **Actions** タブ →「記事を収集」→ **Run workflow** を押して、1回目の収集を動かす（以降は1時間ごとに自動で集まります）
 5. トークンを作る：GitHub の Settings → Developer settings → Fine-grained tokens。対象は**このデータ用リポジトリだけ**、権限は Contents を Read and write
