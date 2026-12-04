@@ -7,10 +7,9 @@
 
 1. このページのファイル一覧の上にある **Use this template** を押す（メニューが出たら **Create a new repository** を選ぶ）
 2. Repository name に `my-discover-data` と入れ、公開範囲を **Private** にして、**Create repository from template** を押す
-3. 作ったリポジトリの `sources.json` を開き、`topics`（話題と、検索に使う言葉）を自分好みに書き換える
-4. **Actions** タブ →「記事を収集」→ **Run workflow** を押して、1回目の収集を動かす（以降は1時間ごとに自動で集まります）
-5. トークンを作る：GitHub の Settings → Developer settings → Fine-grained tokens。対象は**このデータ用リポジトリだけ**、権限は Contents を Read and write
-6. My Discover のアプリを開き、チューニングの「GitHub との連携」に、リポジトリ名（例：`yourname/my-discover-data`）とトークンを入れる
+3. 作ったリポジトリの `sources.json` を開き、`topics`（話題と、検索に使う言葉）を自分好みに書き換えて保存する。作成した直後と、`sources.json` を保存したときに、すぐ記事が集まります（以降は1時間ごとに自動。Actions タブで動きを確かめられます）
+4. トークンを作る：GitHub の Settings → Developer settings → Fine-grained tokens。対象は**このデータ用リポジトリだけ**、権限は Contents を Read and write
+5. My Discover のアプリを開き、チューニングの「GitHub との連携」に、リポジトリ名（例：`yourname/my-discover-data`）とトークンを入れる
 
 アプリの始め方（このサイトにつなぐだけ／自分のサイトを作る）は、[My Discover の README](https://github.com/mkdr45/my-discover#使い始め方) を見てください。
 
